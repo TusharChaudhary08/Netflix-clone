@@ -1,0 +1,1043 @@
+* {
+    margin: 0;
+    padding: 0;
+
+
+}
+
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('font2/NetflixSans-Regular.otf') format('opentype');
+
+}
+
+body {
+    font-family: 'Netflix Sans', 'sans-serif';
+    background-color: black;
+}
+
+.main {
+    height: 100vh;
+    width: 100%;
+    background-image: url(background_img/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: centre;
+    position: relative;
+    top: 0px;
+}
+
+.box {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.7;
+    position: absolute;
+    top: 0px;
+
+}
+
+.navbar {
+    padding-top: 1.8rem;
+    padding-bottom: 1rem;
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+
+
+}
+
+.logo-svg {
+    width: 9rem;
+    height: auto;
+}
+
+
+
+.buttons {
+    display: flex;
+    justify-content: centre;
+}
+
+.button_select {
+
+    font-size: 1rem;
+    padding: 0.6rem 1.5rem 0.6rem 1.5rem;
+    border-radius: 4px;
+    background-color: transparent;
+    color: white;
+
+}
+
+select {
+    outline: 2px solid white;
+    outline-offset: 0.2rem;
+}
+
+select:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 0.2rem;
+}
+
+option {
+    color: black;
+}
+
+
+
+
+
+
+.button_2 {
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0.3rem 0.8rem 0.3rem 0.8rem;
+    margin-left: 20px;
+    border-radius: 4px;
+    color: white;
+    background-color: red;
+    border: none;
+}
+
+
+
+
+.hero {
+    height: 80%;
+    /* 100% height of its parent main  */
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.hero_heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70vw;
+}
+
+
+.hero h1 {
+    font-weight: 900;
+    font-size: 4rem;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+.span_1 {
+    font-size: 1.4rem;
+    padding-bottom: 1rem;
+    text-align: center;
+    color: white;
+}
+
+.span_2 {
+    font-size: 1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+
+
+.hero_input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+input {
+    width: 20rem;
+    padding: 1rem 1rem 1rem 1rem;
+    background-color: rgba(14, 16, 17, 0.81);
+    color: white;
+    border: 0.1rem solid #5f5f5f;
+    border-radius: 4px;
+    box-shadow: none;
+    font-size: large;
+}
+
+input:focus-visible {
+    outline: 0.18rem solid white;
+    outline-offset: 2px;
+
+}
+
+.hero_button {
+    width: 12rem;
+    padding: .9rem 1rem .9rem 1rem;
+    background-color: red;
+    color: white;
+    font-weight: 700;
+    border: none;
+    font-size: 1.4rem;
+    margin-left: 10px;
+    border-radius: 4px;
+}
+
+.seprator {
+    height: 4px;
+    width: auto;
+    background-color: #2e2d2d;
+}
+
+.overview {
+    width: 80vw;
+    margin: auto;
+    height: auto;
+}
+
+.overview_heading {
+    color: white;
+    padding-top: 2rem;
+    font-size: 1.5rem;
+}
+
+
+.wrapper {
+    height: 20rem;
+    /* border: 1px solid white; */
+    color: white;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    gap: 1rem;
+    border-radius: 10px;
+
+
+}
+
+.wrapper::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
+
+.wrapper .item {
+
+    min-width: 18%;
+    height: 80%;
+    line-height: 110px;
+    /* border: 1px solid white; */
+    text-align: center;
+    border-radius: 0.8rem;
+
+}
+
+.item1 {
+    background-image: url(images/bts.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item2 {
+    background-image: url(images/Dhurandar.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item3 {
+    background-image: url(images/OnePiece.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item4 {
+    background-image: url(images/taskaree.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item5 {
+    background-image: url(images/TereIsqMe.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item6 {
+    background-image: url(images/MadeInKorea.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item7 {
+    background-image: url(images/kapil.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item8 {
+    background-image: url(images/WarMachine.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item9 {
+    background-image: url(images/WithLove.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.item10 {
+    background-image: url(images/border2.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.fcards {
+    height: 25rem;
+    margin-top: 1rem;
+    /* border: 1px solid white; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card_heading {
+    color: white;
+    padding-top: 2rem;
+    font-size: 1.3rem;
+}
+
+
+.card {
+    height: 80%;
+    width: 30%;
+    /* border: 1px solid white; */
+    background: linear-gradient(to bottom right, #242d58, #261d33, #351526);
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+.fcards p {
+    font-size: 1rem;
+    color: white;
+    padding-top: 10px;
+}
+
+
+/* butto touch effets */
+button {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:hover {
+    background: rgb(219, 55, 55);
+    outline: 1px solid white;
+}
+
+
+.footer {
+    height: auto;
+    width: 80vw;
+    margin: 2rem auto;
+    /* border: 1px solid white; */
+}
+
+.accordion_outer {
+    color: white;
+    height: auto;
+
+}
+
+.container {
+    width: 95%;
+    height: auto;
+}
+
+
+details {
+    /* border: 1px solid white; */
+    margin-top: 10px;
+    background-color: #2D2D2D;
+    padding: 24px 0 24px 0;
+    cursor: pointer;
+
+    /* #2D2D2D  hover-#414141*/
+
+}
+
+details:hover{
+
+    background-color: #414141;
+
+}
+
+
+
+.info {
+
+    padding: 20px;
+    margin-top: 20px;
+    border-top: 2px solid black;
+    text-align: justify;
+    cursor: pointer;
+    font-size: 1.3rem;
+
+}
+
+summary p {
+    font-size: 1.5rem;
+
+}
+
+
+summary {
+    /*for removing default arrow of dropown  */
+    list-style: none;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-style: 'Netflix Sans';
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+
+summary::-webkit-details-marker {
+    /*for removing default arrow of dropown  */
+    display: none;
+}
+
+
+.footer_2{
+    height: auto;
+    width: 80vw;
+    margin: 20px auto;
+    /* border: 1px solid wheat; */
+
+}
+
+
+
+
+.footer_2 p{
+    
+     color: #b8b0b0;
+     font-size: 1rem;
+}
+
+.footer_2 .links_container{
+    margin-top: 2rem;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+
+.footer_2 .links_inner{
+    display: flex;
+    flex-direction: column;
+    color: #b8b0b0;
+
+}
+
+.footer_2 a{
+    padding: 10px 0 10px 0;
+    color: #b8b0b0;
+    font-size: 1rem;
+
+}
+
+.lang_button{
+    margin-top: 4rem;
+    height: auto;
+    
+}
+
+.name p{
+    color: #b8b0b0;
+    margin-top: 2rem;
+    font-size: 1rem;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 2000px) {
+    /* styles for large screens */
+
+    .wrapper .item {
+        min-width: 14%;
+    }
+
+
+}
+
+@media (max-width: 1600px) {
+    /* styles for large screens */
+
+
+    .wrapper .item {
+        min-width: 15%;
+    }
+
+
+}
+
+
+
+
+
+
+
+@media (max-width: 1400px) {
+    /* styles for large screens */
+
+    .wrapper .item {
+        min-width: 18%;
+    }
+
+
+}
+
+
+@media (max-width: 1200px) {
+    /* styles for desktops */
+
+    .hero h1 {
+        font-weight: 900;
+        font-size: 3rem;
+        padding-bottom: 1rem;
+        text-align: center;
+    }
+
+    .span_1 {
+        font-size: 1rem;
+        padding-bottom: 1rem;
+        text-align: center;
+    }
+
+    .span_2 {
+        font-size: 0.9rem;
+        padding-bottom: 1rem;
+        text-align: center;
+    }
+
+    .wrapper {
+        height: 18rem;
+    }
+
+
+    .wrapper .item {
+        min-width: 20%;
+    }
+
+
+    .fcards {
+        height: 35rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 0px;
+    }
+
+    .card {
+        height: 45%;
+        width: 45%;
+    }
+
+
+    .footer_2 .links_container{
+    grid-template-columns: repeat(3,1fr);
+    /* gap:10px; */
+
+    }
+
+
+ 
+
+
+
+
+
+
+
+
+}
+
+@media (max-width: 992px) {
+    /* styles for small laptops */
+
+    .wrapper {
+        height: 16rem;
+    }
+
+
+    .wrapper .item {
+        min-width: 23%;
+    }
+
+
+    .fcards {
+        height: 55rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .card {
+        height: 24%;
+        width: 90%;
+    }
+
+
+
+
+
+
+}
+
+@media (max-width: 768px) {
+    /* styles for tablets */
+
+
+    .main {
+        height: 80vh;
+    }
+
+    .box {
+        height: 80vh;
+    }
+
+
+    .logo-svg {
+        width: 5rem;
+        height: auto;
+    }
+
+
+    .button_select {
+        font-size: 0.6rem;
+        padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+
+
+    }
+
+    select {
+        outline: 0.8px solid white;
+        outline-offset: 0.1rem;
+    }
+
+    select:focus-visible {
+        outline: 0.8px solid white;
+        outline-offset: 0.1rem;
+    }
+
+    .button_2 {
+        font-size: 0.9rem;
+        padding: 0.1rem 0.6rem 0.1rem 0.6rem;
+        margin-left: 10px;
+    }
+
+
+    .hero h1 {
+        font-weight: 900;
+        font-size: 2.7rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+
+
+
+
+    .hero_input {
+
+        flex-direction: column;
+
+    }
+
+    input {
+        width: 24rem;
+        padding: 0.8rem 0.8rem 0.8rem 0.8rem;
+
+    }
+
+    .hero_button {
+        width: 11rem;
+        padding: .8rem 1rem .8rem 1rem;
+        font-size: 1rem;
+        margin-left: 0px;
+        margin-top: 10px;
+
+    }
+
+    .wrapper {
+        height: 15.8rem;
+    }
+
+
+    .wrapper .item {
+        min-width: 28%;
+    }
+
+
+    .fcards {
+        height: 55rem;
+    }
+
+    .card {
+        height: 24%;
+        width: 90%;
+    }
+
+    .info {
+        font-size: 1.2;
+    }
+
+
+    summary p {
+        font-size: 1.4rem;
+
+    }
+
+    .footer_2 .links_container{
+    grid-template-columns: repeat(2,1fr);
+    /* gap:10px; */
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width: 576px) {
+    /* styles for larger phones */
+
+
+    .hero h1 {
+        font-weight: 900;
+        font-size: 2.5rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+
+    .span_1 {
+        font-size: 1rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+    .span_2 {
+        font-size: 0.8rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+    .hero_heading {
+        width: 80vw;
+    }
+
+
+    input {
+        width: 20rem;
+        padding: 0.5rem 0.6rem 0.5rem 0.6rem;
+
+    }
+
+    .hero_button {
+        width: 9rem;
+        padding: .7rem 1rem .7rem 1rem;
+        font-size: 1rem;
+        margin-left: 0px;
+        margin-top: 10px;
+
+    }
+
+    .overview_heading {
+        font-size: 1.2rem;
+    }
+
+    .wrapper {
+        height: 14rem;
+    }
+
+
+
+    .wrapper .item {
+        min-width: 32%;
+    }
+
+
+    .card_heading {
+        font-size: 0.95rem;
+    }
+
+    .card p {
+        font-size: 0.75rem;
+    }
+
+
+
+    .info {
+        font-size: 1.1;
+    }
+
+
+    summary p {
+        font-size: 1.3rem;
+
+    }
+
+
+    .footer_2 .links_container{
+    grid-template-columns: repeat(1,1fr);
+
+  
+
+    }
+
+    .footer_2 a{
+        font-size: 0.9rem;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width: 480px) {
+    /* styles for small phones */
+
+    .navbar {
+        max-width: 90vw;
+        margin: auto;
+    }
+
+    .button_select {
+        font-size: 0.6rem;
+        padding: 0.1rem 0.5rem 0.1rem 0.5rem;
+
+    }
+
+    select {
+        outline: 0.5px solid white;
+        outline-offset: 0.1rem;
+    }
+
+    select:focus-visible {
+        outline: 0.5px solid white;
+        outline-offset: 0.1rem;
+    }
+
+
+    .button_2 {
+        font-size: 0.6rem;
+        padding: 0.4rem 0.5rem 0.4rem 0.5rem;
+        margin-left: 10px;
+    }
+
+
+
+    .hero h1 {
+        font-weight: 900;
+        font-size: 2rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+
+    .span_1 {
+        font-size: 0.8rem;
+        padding-bottom: 0.6rem;
+        text-align: center;
+    }
+
+    .span_2 {
+        font-size: 0.6rem;
+        padding-bottom: 0.6rem;
+        text-align: center;
+    }
+
+
+
+    input {
+        width: 18rem;
+        padding: 0.4rem 0.6rem 0.4rem 0.6rem;
+
+    }
+
+    .hero_button {
+        width: 8rem;
+        padding: .7rem 0.8rem .7rem 0.8rem;
+        font-size: 0.9rem;
+        margin-left: 0px;
+        margin-top: 10px;
+
+    }
+
+    .wrapper {
+        height: 13.9rem;
+    }
+
+    .wrapper .item {
+        min-width: 38%;
+    }
+
+
+    .info {
+        font-size: 0.9;
+    }
+
+
+    summary p {
+        font-size: 1.1rem;
+
+    }
+
+
+
+
+
+
+
+}
+
+@media (max-width :390px) {
+
+    /* .hero {
+        height: 50%;
+
+        padding-bottom: 60px;
+    } */
+
+    .main {
+
+        height: 70vh;
+
+    }
+
+    .box {
+        height: 70vh;
+    }
+
+
+    .hero h1 {
+        font-weight: 900;
+        font-size: 1.5rem;
+        padding-bottom: 0.8rem;
+        text-align: center;
+    }
+
+    .span_1 {
+        font-size: 0.6rem;
+        padding-bottom: 0.6rem;
+        text-align: center;
+    }
+
+    .span_2 {
+        font-size: 0.5rem;
+        padding-bottom: 0.6rem;
+        text-align: center;
+    }
+
+    input {
+        width: 15rem;
+        padding: 0.4rem;
+        font-size: 0.9rem;
+    }
+
+
+    .hero_button {
+        width: 7rem;
+        padding: .6rem 0.6rem .6rem 0.6rem;
+        font-size: 0.7rem;
+    }
+
+    .wrapper {
+        height: 13rem;
+    }
+
+
+
+    .wrapper .item {
+        min-width: 42%;
+    }
+
+
+    .info {
+        font-size: 0.7;
+        
+    }
+
+
+    summary p {
+        font-size: 1rem;
+
+    }
+
+    summary{
+        padding: 15px;
+    }
+
+    
+details {
+    /* border: 1px solid white; */
+
+    padding: 10px 0 10px 0;
+
+    /* #2D2D2D  hover-#414141*/
+
+}
+
+
+
+
+
+}
