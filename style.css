@@ -189,11 +189,25 @@ input:focus-visible {
     border-radius: 4px;
 }
 
-.seprator {
-    height: 4px;
-    width: auto;
-    background-color: #2e2d2d;
+.curve {
+
+
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    position:absolute;
+    bottom:0;
+
+    z-index: 10;
+
+
 }
+
+/* .seprator {
+    height: 4px;
+
+    background-color: #2e2d2d;
+} */
 
 .overview {
     width: 80vw;
@@ -317,13 +331,27 @@ input:focus-visible {
 .card {
     height: 80%;
     width: 30%;
-    /* border: 1px solid white; */
-    background: linear-gradient(to bottom right, #242d58, #261d33, #351526);
+    background: linear-gradient(to bottom right, #313f86, #443061, #70264e);
     border-radius: 10px;
     padding-left: 10px;
     padding-right: 10px;
 
 }
+
+.card_icon {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding-top: 20%;
+
+
+}
+
+/* .card_icon2 {
+    /* padding-top: 0; 
+
+}*/
+
 
 .fcards p {
     font-size: 1rem;
@@ -378,7 +406,7 @@ details {
 
 }
 
-details:hover{
+details:hover {
 
     background-color: #414141;
 
@@ -423,7 +451,7 @@ summary::-webkit-details-marker {
 }
 
 
-.footer_2{
+.footer_2 {
     height: auto;
     width: 80vw;
     margin: 20px auto;
@@ -434,45 +462,45 @@ summary::-webkit-details-marker {
 
 
 
-.footer_2 p{
-    
-     color: #b8b0b0;
-     font-size: 1rem;
+.footer_2 p {
+
+    color: #b8b0b0;
+    font-size: 1rem;
 }
 
-.footer_2 .links_container{
+.footer_2 .links_container {
     margin-top: 2rem;
     height: auto;
     display: grid;
-    grid-template-columns: repeat(4,1fr);
-    
+    grid-template-columns: repeat(4, 1fr);
+
 }
 
-.footer_2 .links_inner{
+.footer_2 .links_inner {
     display: flex;
     flex-direction: column;
     color: #b8b0b0;
 
 }
 
-.footer_2 a{
+.footer_2 a {
     padding: 10px 0 10px 0;
     color: #b8b0b0;
     font-size: 1rem;
 
 }
 
-.lang_button{
+.lang_button {
     margin-top: 4rem;
     height: auto;
-    
+
 }
 
-.name p{
+.name p {
     color: #b8b0b0;
     margin-top: 2rem;
     font-size: 1rem;
-    
+
 }
 
 
@@ -496,6 +524,9 @@ summary::-webkit-details-marker {
     }
 
 
+
+
+
 }
 
 @media (max-width: 1600px) {
@@ -505,6 +536,9 @@ summary::-webkit-details-marker {
     .wrapper .item {
         min-width: 15%;
     }
+
+
+
 
 
 }
@@ -521,6 +555,11 @@ summary::-webkit-details-marker {
     .wrapper .item {
         min-width: 18%;
     }
+
+    .card_icon2 {
+        padding-top: 0;
+    }
+
 
 
 }
@@ -571,19 +610,16 @@ summary::-webkit-details-marker {
     }
 
 
-    .footer_2 .links_container{
-    grid-template-columns: repeat(3,1fr);
-    /* gap:10px; */
+    .footer_2 .links_container {
+        grid-template-columns: repeat(3, 1fr);
+        /* gap:10px; */
 
     }
 
+    .card_icon {
+        padding-top: 15px;
 
- 
-
-
-
-
-
+    }
 
 
 
@@ -613,6 +649,15 @@ summary::-webkit-details-marker {
         height: 24%;
         width: 90%;
     }
+
+
+    .card_icon {
+        padding-top: 0px;
+
+
+    }
+
+
 
 
 
@@ -725,12 +770,16 @@ summary::-webkit-details-marker {
 
     }
 
-    .footer_2 .links_container{
-    grid-template-columns: repeat(2,1fr);
-    /* gap:10px; */
+    .footer_2 .links_container {
+        grid-template-columns: repeat(2, 1fr);
+
 
     }
 
+
+    .curve svg{
+        height: 60px;
+    }
 
 
 
@@ -824,26 +873,16 @@ summary::-webkit-details-marker {
     }
 
 
-    .footer_2 .links_container{
-    grid-template-columns: repeat(1,1fr);
+    .footer_2 .links_container {
+        grid-template-columns: repeat(1, 1fr);
 
-  
+
 
     }
 
-    .footer_2 a{
+    .footer_2 a {
         font-size: 0.9rem;
     }
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -942,6 +981,11 @@ summary::-webkit-details-marker {
     }
 
 
+    .curve svg{
+        height: 50px;
+    } 
+
+
 
 
 
@@ -1013,7 +1057,7 @@ summary::-webkit-details-marker {
 
     .info {
         font-size: 0.7;
-        
+
     }
 
 
@@ -1022,21 +1066,19 @@ summary::-webkit-details-marker {
 
     }
 
-    summary{
+    summary {
         padding: 15px;
     }
 
-    
-details {
-    /* border: 1px solid white; */
 
-    padding: 10px 0 10px 0;
+    details {
+        /* border: 1px solid white; */
 
-    /* #2D2D2D  hover-#414141*/
+        padding: 10px 0 10px 0;
 
-}
+        /* #2D2D2D  hover-#414141*/
 
-
+    }
 
 
 
